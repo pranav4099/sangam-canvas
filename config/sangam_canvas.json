@@ -1,0 +1,130 @@
+{
+  "mirror_input": true,
+  "use_crossfade": false,
+  "fade_ms": 3000,
+  "ema_smoothing": 0.4,
+  "mouse_control": false,
+  "camera_index": 0,
+  "window_title": "Sangam Canvas",
+  "debug_overlay": false,
+  "fullscreen": true,
+
+  "output_width": 1920,
+  "output_height": 1080,
+  "fit_to_screen": true,
+
+  "cap_width": 640,
+  "cap_height": 360,
+
+  "hands_max_num": 1,
+  "hands_input_width": 256,
+  "hands_every_n_frames": 1,
+
+  "pose_model_complexity_geom": 0,
+  "pose_model_complexity_seg": 0,
+  "pose_input_width_geom": 224,
+  "pose_input_width_seg": 224,
+  "pose_every_n_frames": 1,
+  "pose_max_fps": 12,
+
+  "mask_geometric": true,
+  "use_pose_mask": true,
+  "mask_soft_edges_px": 3,
+  "mask_close_px": 3,
+  "mask_ema": 0.0,
+  "pose_smooth_landmarks": false,
+  "enable_alt_layer": true,
+
+  "mask_draw_outline": false,
+  "mask_outline_color": "white",
+  "mask_outline_thickness": 2,
+
+  "hands_in_mask": true,
+
+  "overlay_font": "HERSHEY_TRIPLEX",
+  "overlay_font_scale": 2.0,
+  "overlay_font_thickness": 4,
+  "overlay_outline_thickness": 10,
+
+  "intro": {
+    "music_enabled": true,
+    "music_file": "../assets/audio/music/path.mp3",
+    "music_volume": 0.9,
+    "music_loop": false,
+    "enabled": true,
+    "region_name": "WEST BENGAL.",
+    "duration_ms": 14000,
+    "fade_ms": 800,
+    "images_per_sec": 30,
+    "use_crossfade": true,
+    "text": "SANGAM CANVAS.",
+    "font": "HERSHEY_TRIPLEX",
+    "font_scale": 2,
+    "text_thickness": 2,
+    "outline_thickness": 2
+  },
+
+  "switch_sound_enabled": true,
+  "switch_sound_file": "../assets/audio/sfx/switch.mp3",
+  "switch_sound_volume": 0.9,
+
+  "prefetch_margin": 8,
+  "fps_smoothing": 0.9,
+
+  "regions": [
+    {
+      "name": "GUJARAT.",
+      "folder": "../assets/images/states/GJ",
+      "x1": 0.00,
+      "y1": 0.40,
+      "x2": 0.50,
+      "y2": 0.60,
+      "switch_sound_file": "../assets/audio/sfx/sfx_region_mellow_1.mp3"
+    },
+    {
+      "name": "WEST BENGAL.",
+      "folder": "../assets/images/states/WB",
+      "x1": 0.50,
+      "y1": 0.40,
+      "x2": 1.00,
+      "y2": 0.60,
+      "switch_sound_file": "../assets/audio/sfx/sfx_region_mellow_2.mp3"
+    },
+    {
+      "name": "TAMIL NADU.",
+      "folder": "../assets/images/states/TN",
+      "x1": 0.00,
+      "y1": 0.80,
+      "x2": 1.00,
+      "y2": 1.00,
+      "switch_sound_file": "../assets/audio/sfx/sfx_region_mellow_3.mp3"
+    },
+    {
+      "name": "ANDHRA PRADESH.",
+      "folder": "../assets/images/states/AP",
+      "x1": 0.00,
+      "y1": 0.60,
+      "x2": 1.00,
+      "y2": 0.80,
+      "switch_sound_file": "../assets/audio/sfx/sfx_region_mellow_4.mp3"
+    },
+    {
+      "name": "JAMMU & KASHMIR.",
+      "folder": "../assets/images/states/JK",
+      "x1": 0.00,
+      "y1": 0.00,
+      "x2": 1.00,
+      "y2": 0.20,
+      "switch_sound_file": "../assets/audio/sfx/sfx_region_mellow_5.mp3"
+    },
+    {
+      "name": "UTTAR PRADESH.",
+      "folder": "../assets/images/states/UP",
+      "x1": 0.00,
+      "y1": 0.20,
+      "x2": 1.00,
+      "y2": 0.40,
+      "switch_sound_file": "../assets/audio/sfx/sfx_region_mellow_6.mp3"
+    }
+  ]
+}

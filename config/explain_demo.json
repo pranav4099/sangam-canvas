@@ -1,0 +1,56 @@
+{
+  "camera_index": 0,
+  "window_title": "Intro - Gujarat Inside Silhouette",
+  "fullscreen": true,
+
+  "output_width": 1920,
+  "output_height": 1080,
+  "fit_to_screen": true,
+
+  "cap_width": 640,
+  "cap_height": 360,
+
+  "mirror_input": true,
+  "mask_geometric": true,
+  "hands_in_mask": true,
+
+  "geom_include_torso": false,
+  "geom_include_legs": false,
+  "geom_include_arms": true,
+  "geom_include_head": true,
+  "geom_connect_head_neck": false,
+
+  "mask_soft_edges_px": 3,
+  "mask_close_px": 3,
+  "mask_ema": 0.0,
+
+  "hands_max_num": 1,
+  "hands_input_width": 256,
+  "hands_every_n_frames": 1,
+
+  "pose_model_complexity_geom": 0,
+  "pose_model_complexity_seg": 0,
+  "pose_input_width_geom": 256,
+  "pose_input_width_seg": 256,
+  "pose_every_n_frames": 1,
+  "pose_max_fps": 30,
+
+  "overlay_folder": "../assets/images/states/GJ",
+  "overlay_images_per_sec": 30.0,
+  "overlay_use_crossfade": true,
+  "prefetch_margin": 8,
+
+  "spots": [
+    { "x": 0.5, "y": 0.1, "color": "#00D1FF" },
+    { "x": 0.10, "y": 0.48, "color": "magenta" },
+    { "x": 0.75, "y": 0.82, "color": "orange" }
+  ],
+  "spot_glow_base_radius_px": 18,
+  "spot_glow_max_radius_px": 48,
+  "spot_pulse_ms": 2200,
+  "spot_touch_radius_px": 96,
+  "spot_aura_shift_px": 10,
+  "spot_appear_sound_file": "../assets/audio/sfx/appear.mp3",
+  "spot_disappear_sound_file": "../assets/audio/sfx/sfx_region_mellow_1.mp3",
+  "spot_sound_volume": 0.9
+}
